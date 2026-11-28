@@ -3,7 +3,7 @@
 - 🎓 **formação:** análise e desenvolvimento de sistemas — em andamento
 - 🌱 **estudando atualmente:** java e javascript
 - 💡 **conhecimentos sólidos:** HTML, CSS e SQL
-- 📫 **linkedin:** (linkedin.com/in/karolms/)
+- 📫 **contato:** [linkedin](linkedin.com/in/karolms/)
 
 ---
 
