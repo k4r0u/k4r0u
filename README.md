@@ -7,15 +7,22 @@
 
 ---
 
-**conhecimentos atuais:**
+<p><strong>conhecimentos atuais:</strong></p>
+<p>
+  <img src="https://jsdelivr.net" width="40" height="40" alt="html5" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="css3" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="sql" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="git" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="github" />
+</p>
 
-![html5](https://shields.io)
-![css3](https://shields.io)
-![sql](https://shields.io)
-![git](https://shields.io)
-![github](https://shields.io)
+<p><strong>aprendendo:</strong></p>
+<p>
+  <img src="https://jsdelivr.net" width="40" height="40" alt="java" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="javascript" />
+</p>
 
-**aprendendo:**
-
-![java](https://shields.io)
-![javascript](https://shields.io)
+<p><strong>próximo objetivo:</strong></p>
+<p>
+  <img src="https://jsdelivr.net" width="40" height="40" alt="python" />
+</p>
