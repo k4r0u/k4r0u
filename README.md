@@ -1,4 +1,4 @@
-### ois, eu sou a karol e atualmente estou no último semestre de análise e desenvolvimento de sistemas
+### ois, eu sou a karol
 
 - 🎓 **formação:** análise e desenvolvimento de sistemas — em andamento
 - 🌱 **estudando atualmente:** java e javascript
