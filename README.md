@@ -1,16 +1,19 @@
-## Hi there 👋
+### ois, eu sou a karol e atualmente estou no último semestre de análise e desenvolvimento de sistemas
 
-<!--
-**k4r0u/k4r0u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 **formação:** Análise e Desenvolvimento de Sistemas (ADS) — em andamento
+- 🌱 **estudando atualmente:** Java (Programação Orientada a Objetos) e JavaScript
+- 💡 **conhecimentos sólidos:** HTML, CSS e SQL
+- 📫 **contato:** [LinkedIn](linkedin.com/in/karolms/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**conhecimentos atuais:**
+![html5](https://shields.io)
+![css3](https://shields.io)
+![sql](https://shields.io)
+![git](https://shields.io)
+![github](https://shields.io)
+
+**aprendendo:**
+![java](https://shields.io)
+![javascript](https://shields.io)
