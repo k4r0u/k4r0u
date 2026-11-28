@@ -7,22 +7,8 @@
 
 ---
 
-<p><strong>conhecimentos atuais:</strong></p>
-<p>
-  <img src="https://jsdelivr.net" width="40" height="40" alt="html5" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="css3" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="sql" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="git" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="github" />
-</p>
+**conhecimentos atuais:**
+`html5` • `css3` • `sql` • `git` • `github`
 
-<p><strong>aprendendo:</strong></p>
-<p>
-  <img src="https://jsdelivr.net" width="40" height="40" alt="java" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="javascript" />
-</p>
-
-<p><strong>próximo objetivo:</strong></p>
-<p>
-  <img src="https://jsdelivr.net" width="40" height="40" alt="python" />
-</p>
+**aprendendo:**
+`java` • `javascript`
